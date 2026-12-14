@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Şeytanın Tahtı",
+    "slug": "seytanin-tahti",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "seytanintahti",
+    "userInterfaceStyle": "dark",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true },
+    "web": { "bundler": "metro" }
+  }
+}
